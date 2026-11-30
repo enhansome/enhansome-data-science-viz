@@ -18,10 +18,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T18:41:27Z",
-                "open_issues": 41,
+                "open_issues": 43,
                 "owner": "josephmisiti",
                 "repo": "awesome-machine-learning",
-                "stars": 74936,
+                "stars": 74942,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:52:41.863Z"
@@ -42,7 +42,7 @@
                 "open_issues": 228,
                 "owner": "jakevdp",
                 "repo": "PythonDataScienceHandbook",
-                "stars": 50528,
+                "stars": 50533,
                 "topics": [
                   "jupyter-notebook",
                   "matplotlib",
@@ -70,7 +70,7 @@
                 "open_issues": 93,
                 "owner": "floodsung",
                 "repo": "Deep-Learning-Papers-Reading-Roadmap",
-                "stars": 39607,
+                "stars": 39605,
                 "topics": [
                   "deep-learning"
                 ]
@@ -134,7 +134,7 @@
                 "open_issues": 204,
                 "owner": "CamDavidsonPilon",
                 "repo": "Probabilistic-Programming-and-Bayesian-Methods-for-Hackers",
-                "stars": 28213,
+                "stars": 28215,
                 "topics": [
                   "bayesian-methods",
                   "data-science",
@@ -162,7 +162,7 @@
                 "open_issues": 0,
                 "owner": "dive-into-machine-learning",
                 "repo": "dive-into-machine-learning",
-                "stars": 11368,
+                "stars": 11369,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:52:41.863Z"
@@ -183,7 +183,7 @@
                 "open_issues": 21,
                 "owner": "aymericdamien",
                 "repo": "TopDeepLearning",
-                "stars": 6474,
+                "stars": 6477,
                 "topics": [
                   "deep-learning",
                   "machine-learning",
@@ -212,11 +212,11 @@
                 "id": 843222,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-28T17:22:44Z",
-                "open_issues": 2175,
+                "last_commit": "2026-11-30T10:57:56Z",
+                "open_issues": 2165,
                 "owner": "scikit-learn",
                 "repo": "scikit-learn",
-                "stars": 68368,
+                "stars": 68389,
                 "topics": [
                   "data-analysis",
                   "data-science",
@@ -240,10 +240,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-26T05:31:44Z",
-                "open_issues": 306,
+                "open_issues": 322,
                 "owner": "keras-team",
                 "repo": "keras",
-                "stars": 64460,
+                "stars": 64458,
                 "topics": [
                   "data-science",
                   "deep-learning",
@@ -295,10 +295,10 @@
                 "language": "C++",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-29T06:04:07Z",
-                "open_issues": 463,
+                "open_issues": 464,
                 "owner": "dmlc",
                 "repo": "xgboost",
-                "stars": 29029,
+                "stars": 29033,
                 "topics": [
                   "distributed-systems",
                   "gbdt",
@@ -326,7 +326,7 @@
                 "open_issues": 312,
                 "owner": "EpistasisLab",
                 "repo": "tpot",
-                "stars": 10062,
+                "stars": 10063,
                 "topics": [
                   "adsp",
                   "ag066833",
@@ -389,7 +389,7 @@
                 "open_issues": 0,
                 "owner": "VowpalWabbit",
                 "repo": "vowpal_wabbit",
-                "stars": 8747,
+                "stars": 8749,
                 "topics": [
                   "active-learning",
                   "c-plus-plus",
@@ -482,7 +482,7 @@
                 "open_issues": 128,
                 "owner": "openai",
                 "repo": "gym",
-                "stars": 37235,
+                "stars": 37236,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:52:41.863Z"
@@ -503,7 +503,7 @@
                 "open_issues": 579,
                 "owner": "tflearn",
                 "repo": "tflearn",
-                "stars": 9556,
+                "stars": 9555,
                 "topics": [
                   "data-science",
                   "deep-learning",
@@ -588,7 +588,7 @@
                 "open_issues": 229,
                 "owner": "aymericdamien",
                 "repo": "TensorFlow-Examples",
-                "stars": 43730,
+                "stars": 43729,
                 "topics": [
                   "deep-learning",
                   "examples",
@@ -607,17 +607,24 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "Python implementation of algorithms from Russell And Norvig's \"Artificial Intelligence - A Modern Approach\"",
-                "homepage": null,
+                "description": "Python implementations of the algorithms of Russell and Norvig's \"Artificial Intelligence: A Modern Approach\"",
+                "homepage": "https://aimacode.github.io/aima-python/",
                 "id": 50881110,
                 "language": "Jupyter Notebook",
                 "license": "MIT",
-                "last_commit": "2026-11-20T00:43:40Z",
+                "last_commit": "2026-11-30T02:50:41Z",
                 "open_issues": 6,
                 "owner": "aimacode",
                 "repo": "aima-python",
-                "stars": 8893,
-                "topics": []
+                "stars": 8894,
+                "topics": [
+                  "aima",
+                  "aimacode",
+                  "algorithms",
+                  "artificial-intelligence",
+                  "python",
+                  "russell-norvig"
+                ]
               },
               "first_seen": "2026-08-28T13:52:41.863Z"
             }
@@ -646,11 +653,11 @@
                 "id": 155220641,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T09:42:33Z",
-                "open_issues": 1219,
+                "last_commit": "2026-11-30T11:04:47Z",
+                "open_issues": 1255,
                 "owner": "huggingface",
                 "repo": "transformers",
-                "stars": 169347,
+                "stars": 169415,
                 "topics": [
                   "audio",
                   "deep-learning",
@@ -688,7 +695,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-21T10:00:45Z",
-                "open_issues": 278,
+                "open_issues": 280,
                 "owner": "explosion",
                 "repo": "spaCy",
                 "stars": 34098,
@@ -730,7 +737,7 @@
                 "open_issues": 554,
                 "owner": "facebookresearch",
                 "repo": "fastText",
-                "stars": 26498,
+                "stars": 26497,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:52:41.863Z"
@@ -751,7 +758,7 @@
                 "open_issues": 245,
                 "owner": "nltk",
                 "repo": "nltk",
-                "stars": 14775,
+                "stars": 14776,
                 "topics": [
                   "machine-learning",
                   "natural-language-processing",
@@ -778,7 +785,7 @@
                 "open_issues": 75,
                 "owner": "sloria",
                 "repo": "TextBlob",
-                "stars": 9557,
+                "stars": 9556,
                 "topics": [
                   "natural-language-processing",
                   "nlp",
@@ -924,7 +931,7 @@
                 "open_issues": 12,
                 "owner": "oxford-cs-deepnlp-2017",
                 "repo": "lectures",
-                "stars": 15846,
+                "stars": 15845,
                 "topics": [
                   "deep-learning",
                   "machine-learning",
@@ -964,7 +971,7 @@
                 "open_issues": 76,
                 "owner": "karpathy",
                 "repo": "convnetjs",
-                "stars": 11224,
+                "stars": 11223,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:52:41.863Z"
@@ -985,7 +992,7 @@
                 "open_issues": 5,
                 "owner": "david-gpu",
                 "repo": "srez",
-                "stars": 5260,
+                "stars": 5259,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:52:41.863Z"
@@ -1093,7 +1100,7 @@
                 "open_issues": 39,
                 "owner": "commaai",
                 "repo": "research",
-                "stars": 4126,
+                "stars": 4125,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:52:41.863Z"
@@ -1111,7 +1118,7 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2024-06-23T16:11:30Z",
-                "open_issues": 13,
+                "open_issues": 12,
                 "owner": "toddmotto",
                 "repo": "public-apis",
                 "stars": 2742,
@@ -1142,7 +1149,7 @@
                 "open_issues": 300,
                 "owner": "binux",
                 "repo": "pyspider",
-                "stars": 16742,
+                "stars": 16741,
                 "topics": [
                   "crawler",
                   "python"
@@ -1225,11 +1232,11 @@
                 "id": 1844194,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-26T07:10:24Z",
-                "open_issues": 138,
+                "last_commit": "2026-11-29T16:20:59Z",
+                "open_issues": 136,
                 "owner": "PyTables",
                 "repo": "PyTables",
-                "stars": 1377,
+                "stars": 1378,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:52:41.863Z"
@@ -1293,11 +1300,11 @@
                 "id": 8843683,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T08:47:18Z",
-                "open_issues": 509,
+                "last_commit": "2026-11-29T16:47:58Z",
+                "open_issues": 502,
                 "owner": "chartjs",
                 "repo": "Chart.js",
-                "stars": 67834,
+                "stars": 67837,
                 "topics": [
                   "canvas",
                   "chart",
@@ -1322,10 +1329,10 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2026-11-28T00:51:49Z",
-                "open_issues": 826,
+                "open_issues": 828,
                 "owner": "plotly",
                 "repo": "plotly.js",
-                "stars": 18393,
+                "stars": 18392,
                 "topics": [
                   "charting-library",
                   "charts",
@@ -1356,7 +1363,7 @@
                 "open_issues": 1,
                 "owner": "frappe",
                 "repo": "charts",
-                "stars": 15104,
+                "stars": 15105,
                 "topics": [
                   "chart",
                   "graph",
@@ -1385,7 +1392,7 @@
                 "open_issues": 179,
                 "owner": "antvis",
                 "repo": "G2",
-                "stars": 12676,
+                "stars": 12677,
                 "topics": [
                   "animation",
                   "canvas",
@@ -1681,10 +1688,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-28T23:04:26Z",
-                "open_issues": 18,
+                "open_issues": 19,
                 "owner": "vinta",
                 "repo": "awesome-python",
-                "stars": 337836,
+                "stars": 338071,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1712,7 +1719,7 @@
                 "open_issues": 75,
                 "owner": "donnemartin",
                 "repo": "interactive-coding-challenges",
-                "stars": 31975,
+                "stars": 31977,
                 "topics": [
                   "algorithm",
                   "coding",
@@ -1766,7 +1773,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T09:55:12.374Z",
+    "last_updated": "2026-11-30T11:10:44.365Z",
     "original_repository_info": {
       "archived": false,
       "description": ":boom: :chart_with_upwards_trend: A curated list of data science, analysis and visualization tools",
